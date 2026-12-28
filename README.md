@@ -17,7 +17,7 @@ adaptive graphics.
 **Tech Stack:** JavaScript, Three.js, Node.js, Cloudflare Workers
 
 [GitHub Repository](https://github.com/vighnesh-chavan/dinosaur-lost-signal) ·
-[Play Game](https://dinosaur-lost-signal.coditas.net/)
+[Play Game](https://lost-signal.vighnesh-chavan.workers.dev/)
 
 ### 💳 PayResolve AI
 
