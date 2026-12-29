@@ -45,7 +45,8 @@ An evolving collection of interactive system design notes,
 covering low-level design, architecture, design patterns,
 implementation approaches and engineering trade-offs.
 
-[GitHub Repository](https://github.com/vighnesh-chavan/system-design)
+[GitHub Repository](https://github.com/vighnesh-chavan/system-design) ·
+[View Notes](https://vighnesh-chavan.github.io/system-design/)
 
 ## 🛠️ Technical Skills
 
