@@ -39,6 +39,15 @@ with MLX-based model inference through gaming simulations.
 
 [GitHub Repository](https://github.com/vighnesh-chavan/laya-demo)
 
+### 🧩 DSA Study
+
+An interactive Python data structures and algorithms study platform
+featuring 400 lessons, step-by-step visualizations, brute-force and
+optimized approaches, complexity analysis, practice puzzles and flashcards.
+
+[GitHub Repository](https://github.com/vighnesh-chavan/DSA) ·
+[View Study Website](https://vighnesh-chavan.github.io/DSA/)
+
 ### 📚 System Design Notes
 
 An evolving collection of interactive system design notes,
